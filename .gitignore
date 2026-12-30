@@ -1,0 +1,11 @@
+downloads/
+profile/
+node_modules/
+*.log
+*.tmp
+*.zip
+*.tar.gz
+.env
+.env.*
+.DS_Store
+Thumbs.db

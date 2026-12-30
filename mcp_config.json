@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gemini-web": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/src/index.mjs"
+      ]
+    }
+  }
+}

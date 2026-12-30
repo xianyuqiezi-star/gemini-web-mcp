@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "gemini-web-mcp",
+  "displayName": "Gemini Web Headless MCP",
+  "version": "0.1.0",
+  "description": "Zero-dependency headless Chrome + raw CDP MCP server for gemini.google.com — 100% silent background chat, Deep Research, file uploads, and full-size image downloads with zero popups or focus theft.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "xianyuqiezi-star",
+    "url": "https://github.com/xianyuqiezi-star"
+  },
+  "homepage": "https://github.com/xianyuqiezi-star/gemini-web-mcp",
+  "repository": "https://github.com/xianyuqiezi-star/gemini-web-mcp",
+  "license": "MIT",
+  "keywords": [
+    "gemini",
+    "antigravity",
+    "mcp",
+    "cdp",
+    "headless",
+    "chrome",
+    "silent",
+    "zero-dependency"
+  ],
+  "suggestedPrompts": [
+    "Check headless Gemini Web login status and available models",
+    "Ask Gemini Web in a temporary chat silently in the background",
+    "Generate a full-size image with Gemini Web and download it without popups"
+  ]
+}
